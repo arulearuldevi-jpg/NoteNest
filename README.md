@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NoteNest – Notes Management Application
 
 NoteNest is a React-based Notes Management Application that helps users create, manage, edit, delete, and search their personal notes.
@@ -57,4 +58,4 @@ NoteNest is a React-based Notes Management Application that helps users create, 
 
 ## Author
 
-Created as part of my Week 3 learning project.
+
