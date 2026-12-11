@@ -58,4 +58,4 @@ NoteNest is a React-based Notes Management Application that helps users create, 
 
 ## Author
 
-
+Created as part of my Week 3 learning project.
